@@ -160,7 +160,7 @@ public class BlancoBatchProcessBatchProcess {
         System.out.println("BlancoBatchProcessBatchProcess: Usage:");
         System.out.println("  java blanco.batchprocess.task.BlancoBatchProcessBatchProcess -verbose=value1 -metadir=value2 -targetdir=value3 -tmpdir=value4 -encoding=value5 -targetlang=value6 -runtimepackage=value7");
         System.out.println("    -verbose");
-        System.out.println("      explanation[verboseモードで動作させるかどうか。]");
+        System.out.println("      explanation[Whether to run in verbose mode.]");
         System.out.println("      type[boolean]");
         System.out.println("      default value[false]");
         System.out.println("    -metadir");

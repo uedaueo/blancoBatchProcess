@@ -23,7 +23,7 @@ public class BlancoBatchProcessMessage {
      */
     public String getMbbpi001(final String arg0) {
         if (arg0 == null) {
-            throw new IllegalArgumentException("メソッド[getMbbpi001]のパラメータ[arg0]にnullが与えられました。しかし、このパラメータにnullを与えることはできません。");
+            throw new IllegalArgumentException("The parameter [arg0] of the method [getMbbpi001] has been given null. However, null cannot be given to this parameter.");
         }
 
         return "[MBBPI001] " + fBundle.getMbbpi001(arg0);
@@ -40,7 +40,7 @@ public class BlancoBatchProcessMessage {
      */
     public String getMbbpi002(final String arg0) {
         if (arg0 == null) {
-            throw new IllegalArgumentException("メソッド[getMbbpi002]のパラメータ[arg0]にnullが与えられました。しかし、このパラメータにnullを与えることはできません。");
+            throw new IllegalArgumentException("The parameter [arg0] of the method [getMbbpi002] has been given null. However, null cannot be given to this parameter.");
         }
 
         return "[MBBPI002] " + fBundle.getMbbpi002(arg0);
@@ -58,10 +58,10 @@ public class BlancoBatchProcessMessage {
      */
     public String getMbbpi003(final String arg0, final String arg1) {
         if (arg0 == null) {
-            throw new IllegalArgumentException("メソッド[getMbbpi003]のパラメータ[arg0]にnullが与えられました。しかし、このパラメータにnullを与えることはできません。");
+            throw new IllegalArgumentException("The parameter [arg0] of the method [getMbbpi003] has been given null. However, null cannot be given to this parameter.");
         }
         if (arg1 == null) {
-            throw new IllegalArgumentException("メソッド[getMbbpi003]のパラメータ[arg1]にnullが与えられました。しかし、このパラメータにnullを与えることはできません。");
+            throw new IllegalArgumentException("The parameter [arg1] of the method [getMbbpi003] has been given null. However, null cannot be given to this parameter.");
         }
 
         return "[MBBPI003] " + fBundle.getMbbpi003(arg0, arg1);
@@ -78,7 +78,7 @@ public class BlancoBatchProcessMessage {
      */
     public String getMbbpa001(final String arg0) {
         if (arg0 == null) {
-            throw new IllegalArgumentException("メソッド[getMbbpa001]のパラメータ[arg0]にnullが与えられました。しかし、このパラメータにnullを与えることはできません。");
+            throw new IllegalArgumentException("The parameter [arg0] of the method [getMbbpa001] has been given null. However, null cannot be given to this parameter.");
         }
 
         return "[MBBPA001] " + fBundle.getMbbpa001(arg0);
