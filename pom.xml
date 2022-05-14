@@ -5,7 +5,7 @@
 	<groupId>blanco.batchprocess</groupId>
 	<artifactId>blanco-batchprocess</artifactId>
 	<packaging>jar</packaging>
-	<version>2.1.3</version>
+	<version>2.1.4</version>
 	<name>blanco-batchprocess</name>
 	<url>https://igapyon.github.io/blancofw-maven2</url>
 
@@ -132,12 +132,46 @@
 			<version>[1.9.7,2.0)</version>
 		</dependency>
 
+		<!-- https://mvnrepository.com/artifact/org.apache.poi/poi -->
+		<dependency>
+			<groupId>org.apache.poi</groupId>
+			<artifactId>poi</artifactId>
+			<version>5.2.2</version>
+		</dependency>
+
+		<!-- https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml -->
+		<dependency>
+			<groupId>org.apache.poi</groupId>
+			<artifactId>poi-ooxml</artifactId>
+			<version>5.2.2</version>
+		</dependency>
+
+		<dependency>
+			<groupId>org.apache.poi</groupId>
+			<artifactId>poi-ooxml-full</artifactId>
+			<version>5.2.2</version>
+		</dependency>
+
+		<!-- https://mvnrepository.com/artifact/org.apache.poi/poi-scratchpad -->
+		<dependency>
+			<groupId>org.apache.poi</groupId>
+			<artifactId>poi-scratchpad</artifactId>
+			<version>5.2.2</version>
+		</dependency>
+
+		<!-- just required by xmlbeans' runtime. -->
+		<!-- https://mvnrepository.com/artifact/org.apache.logging.log4j/log4j-core -->
+		<dependency>
+			<groupId>org.apache.logging.log4j</groupId>
+			<artifactId>log4j-core</artifactId>
+			<version>2.17.2</version>
+		</dependency>
+
 		<!-- https://mvnrepository.com/artifact/org.apache.xmlbeans/xmlbeans -->
 		<dependency>
 			<groupId>org.apache.xmlbeans</groupId>
 			<artifactId>xmlbeans</artifactId>
-			<version>3.1.0</version>
-			<!--			            <version>2.6.0</version>-->
+			<version>5.0.3</version>
 		</dependency>
 
 		<!-- https://mvnrepository.com/artifact/junit/junit -->
@@ -162,7 +196,7 @@
 						<phase>generate-sources</phase>
 						<configuration>
 							<target>
-								<taskdef name="blancoanttask" classname="blanco.anttask.task.BlancoAntTaskTask" classpathref="maven.runtime.classpath">
+								<taskdef name="blancoanttask" classname="blanco.anttask.task.BlancoAntTaskTask" classpathref="maven.compile.classpath">
 								</taskdef>
 								<blancoanttask metadir="meta/program" encoding="${project.build.sourceEncoding}" />
 							</target>
@@ -177,7 +211,7 @@
 						<phase>generate-sources</phase>
 						<configuration>
 							<target>
-								<taskdef name="blancoconstants" classname="blanco.constants.task.BlancoConstantsTask" classpathref="maven.runtime.classpath">
+								<taskdef name="blancoconstants" classname="blanco.constants.task.BlancoConstantsTask" classpathref="maven.compile.classpath">
 								</taskdef>
 								<blancoconstants metadir="meta/program" encoding="${project.build.sourceEncoding}" />
 							</target>
@@ -192,7 +226,7 @@
 						<phase>generate-sources</phase>
 						<configuration>
 							<target>
-								<taskdef name="blancomessage" classname="blanco.message.task.BlancoMessageTask" classpathref="maven.runtime.classpath">
+								<taskdef name="blancomessage" classname="blanco.message.task.BlancoMessageTask" classpathref="maven.compile.classpath">
 								</taskdef>
 								<blancomessage metadir="meta/program" encoding="${project.build.sourceEncoding}" />
 							</target>
@@ -207,7 +241,7 @@
 						<phase>generate-sources</phase>
 						<configuration>
 							<target>
-								<taskdef name="blancometa2xml" classname="blanco.meta2xml.task.BlancoMeta2XmlTask" classpathref="maven.runtime.classpath">
+								<taskdef name="blancometa2xml" classname="blanco.meta2xml.task.BlancoMeta2XmlTask" classpathref="maven.compile.classpath">
 								</taskdef>
 								<blancometa2xml metadir="meta/program" encoding="${project.build.sourceEncoding}" />
 							</target>
@@ -222,7 +256,7 @@
 						<phase>generate-sources</phase>
 						<configuration>
 							<target>
-								<taskdef name="blancoresourcebundle" classname="blanco.resourcebundle.task.BlancoResourceBundleTask" classpathref="maven.runtime.classpath">
+								<taskdef name="blancoresourcebundle" classname="blanco.resourcebundle.task.BlancoResourceBundleTask" classpathref="maven.compile.classpath">
 								</taskdef>
 								<blancoresourcebundle metadir="meta/program" encoding="${project.build.sourceEncoding}" />
 							</target>
@@ -237,7 +271,7 @@
 						<phase>generate-sources</phase>
 						<configuration>
 							<target>
-								<taskdef name="blancovalueobject" classname="blanco.valueobject.task.BlancoValueObjectTask" classpathref="maven.runtime.classpath">
+								<taskdef name="blancovalueobject" classname="blanco.valueobject.task.BlancoValueObjectTask" classpathref="maven.compile.classpath">
 								</taskdef>
 								<blancovalueobject metadir="meta/program" encoding="${project.build.sourceEncoding}" />
 								<!--								<blancovalueobject metadir="meta/objects" encoding="${project.build.sourceEncoding}" sheetType="php" targetdir="sample" targetStyle="maven" verbose="true" />-->
@@ -253,7 +287,7 @@
 						<phase>generate-sources</phase>
 						<configuration>
 							<target>
-								<taskdef name="blancostringgroup" classname="blanco.stringgroup.task.BlancoStringGroupTask" classpathref="maven.runtime.classpath">
+								<taskdef name="blancostringgroup" classname="blanco.stringgroup.task.BlancoStringGroupTask" classpathref="maven.compile.classpath">
 								</taskdef>
 								<blancostringgroup metadir="meta/program" encoding="${project.build.sourceEncoding}" />
 							</target>
