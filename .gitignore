@@ -1,6 +1,13 @@
+.classpath
+.project
+.idea
+.vscode
+.settings
+.DS_Store
+*.iml
 /bin/
-/tmp/
 /blancoBatchProcess-*-src.zip
 /target/
-*.iml
-.idea/
+/tmp/
+/classes
+~$*
