@@ -1,9 +1,10 @@
 package blanco.sample.batchprocess;
 
-import junit.framework.TestCase;
+import org.junit.jupiter.api.Test;
 
-public class Sample2BatchProcessTest extends TestCase {
+public class Sample2BatchProcessTest {
 
+    @Test
     public void testMain() {
         if (false) {
             // System.exit will be executed internally when you run this JUnit.
