@@ -83,8 +83,7 @@ class BlancoBatchProcessExpandProcess {
 
         // To make it compatible with the previous version, output to the /main subfolder.
         final File fileBlancoMain = new File(argDirectoryTarget
-                .getAbsolutePath()
-                + "/main");
+                .getAbsolutePath());
 
         fCgFactory = BlancoCgObjectFactory.getInstance();
         fCgSourceFile = fCgFactory.createSourceFile(argProcessStructure

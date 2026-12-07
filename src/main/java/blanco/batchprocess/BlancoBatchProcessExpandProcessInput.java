@@ -96,6 +96,7 @@ class BlancoBatchProcessExpandProcessInput {
         try {
             final BlancoValueObjectXml2JavaClass xml2java = new BlancoValueObjectXml2JavaClass();
             xml2java.setEncoding(fEncoding);
+            xml2java.setTargetStyleAdvanced(true);
             xml2java.structure2Source(voStructure, argDirectoryTarget);
         } catch (IOException e) {
             // TODO Auto-generated catch block.

@@ -65,6 +65,10 @@ public class BlancoBatchProcessBatchProcess {
                 input.setTargetlang(arg.substring(12));
             } else if (arg.startsWith("-runtimepackage=")) {
                 input.setRuntimepackage(arg.substring(16));
+            } else if (arg.startsWith("-targetStyle=")) {
+                input.setTargetStyle(arg.substring(13));
+            } else if (arg.startsWith("-lineSeparator=")) {
+                input.setLineSeparator(arg.substring(15));
             } else if (arg.equals("-?") || arg.equals("-help")) {
                 usage();
                 System.exit(END_SUCCESS);
@@ -158,7 +162,7 @@ public class BlancoBatchProcessBatchProcess {
      */
     public static final void usage() {
         System.out.println("BlancoBatchProcessBatchProcess: Usage:");
-        System.out.println("  java blanco.batchprocess.task.BlancoBatchProcessBatchProcess -verbose=value1 -metadir=value2 -targetdir=value3 -tmpdir=value4 -encoding=value5 -targetlang=value6 -runtimepackage=value7");
+        System.out.println("  java blanco.batchprocess.task.BlancoBatchProcessBatchProcess -verbose=value1 -metadir=value2 -targetdir=value3 -tmpdir=value4 -encoding=value5 -targetlang=value6 -runtimepackage=value7 -targetStyle=value8 -lineSeparator=value9");
         System.out.println("    -verbose");
         System.out.println("      explanation[Whether to run in verbose mode.]");
         System.out.println("      type[boolean]");
@@ -185,6 +189,14 @@ public class BlancoBatchProcessBatchProcess {
         System.out.println("    -runtimepackage");
         System.out.println("      explanation[ランタイムクラスを生成する生成先を指定します。無指定の場合には 定義書の値を基準に生成されます。]");
         System.out.println("      type[string]");
+        System.out.println("    -targetStyle");
+        System.out.println("      explanation[出力先フォルダの書式を指定します。<br>\nblanco: [targetdir]/main<br>\nmaven: [targetdir]/main/java<br>\nfree: [targetdir](targetdirが無指定の場合はblanco/main)]");
+        System.out.println("      type[string]");
+        System.out.println("      default value[blanco]");
+        System.out.println("    -lineSeparator");
+        System.out.println("      explanation[行末記号をしていします。LF=0x0a, CR=0x0d, CFLF=0x0d0x0a とします。LFがデフォルトです。]");
+        System.out.println("      type[string]");
+        System.out.println("      default value[LF]");
         System.out.println("    -? , -help");
         System.out.println("      explanation[show the usage.]");
     }

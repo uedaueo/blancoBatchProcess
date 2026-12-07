@@ -58,6 +58,22 @@ public class BlancoBatchProcessProcessInput {
     private String fRuntimepackage;
 
     /**
+     * 出力先フォルダの書式を指定します。&amp;lt;br&amp;gt;\nblanco: [targetdir]/main&amp;lt;br&amp;gt;\nmaven: [targetdir]/main/java&amp;lt;br&amp;gt;\nfree: [targetdir](targetdirが無指定の場合はblanco/main)
+     *
+     * フィールド: [targetStyle]。
+     * デフォルト: [blanco]。
+     */
+    private String fTargetStyle = "blanco";
+
+    /**
+     * 行末記号をしていします。LF=0x0a, CR=0x0d, CFLF=0x0d0x0a とします。LFがデフォルトです。
+     *
+     * フィールド: [lineSeparator]。
+     * デフォルト: [LF]。
+     */
+    private String fLineSeparator = "LF";
+
+    /**
      * フィールド [verbose] の値を設定します。
      *
      * フィールドの説明: [Whether to run in verbose mode.]。
@@ -216,6 +232,52 @@ public class BlancoBatchProcessProcessInput {
     }
 
     /**
+     * フィールド [targetStyle] の値を設定します。
+     *
+     * フィールドの説明: [出力先フォルダの書式を指定します。&lt;br&gt;\nblanco: [targetdir]/main&lt;br&gt;\nmaven: [targetdir]/main/java&lt;br&gt;\nfree: [targetdir](targetdirが無指定の場合はblanco/main)]。
+     *
+     * @param argTargetStyle フィールド[targetStyle]に設定する値。
+     */
+    public void setTargetStyle(final String argTargetStyle) {
+        fTargetStyle = argTargetStyle;
+    }
+
+    /**
+     * フィールド [targetStyle] の値を取得します。
+     *
+     * フィールドの説明: [出力先フォルダの書式を指定します。&lt;br&gt;\nblanco: [targetdir]/main&lt;br&gt;\nmaven: [targetdir]/main/java&lt;br&gt;\nfree: [targetdir](targetdirが無指定の場合はblanco/main)]。
+     * デフォルト: [blanco]。
+     *
+     * @return フィールド[targetStyle]から取得した値。
+     */
+    public String getTargetStyle() {
+        return fTargetStyle;
+    }
+
+    /**
+     * フィールド [lineSeparator] の値を設定します。
+     *
+     * フィールドの説明: [行末記号をしていします。LF=0x0a, CR=0x0d, CFLF=0x0d0x0a とします。LFがデフォルトです。]。
+     *
+     * @param argLineSeparator フィールド[lineSeparator]に設定する値。
+     */
+    public void setLineSeparator(final String argLineSeparator) {
+        fLineSeparator = argLineSeparator;
+    }
+
+    /**
+     * フィールド [lineSeparator] の値を取得します。
+     *
+     * フィールドの説明: [行末記号をしていします。LF=0x0a, CR=0x0d, CFLF=0x0d0x0a とします。LFがデフォルトです。]。
+     * デフォルト: [LF]。
+     *
+     * @return フィールド[lineSeparator]から取得した値。
+     */
+    public String getLineSeparator() {
+        return fLineSeparator;
+    }
+
+    /**
      * Gets the string representation of this value object.
      *
      * <P>Precautions for use</P>
@@ -237,6 +299,8 @@ public class BlancoBatchProcessProcessInput {
         buf.append(",encoding=" + fEncoding);
         buf.append(",targetlang=" + fTargetlang);
         buf.append(",runtimepackage=" + fRuntimepackage);
+        buf.append(",targetStyle=" + fTargetStyle);
+        buf.append(",lineSeparator=" + fLineSeparator);
         buf.append("]");
         return buf.toString();
     }
@@ -280,5 +344,11 @@ public class BlancoBatchProcessProcessInput {
         // Name: fRuntimepackage
         // Type: java.lang.String
         target.fRuntimepackage = this.fRuntimepackage;
+        // Name: fTargetStyle
+        // Type: java.lang.String
+        target.fTargetStyle = this.fTargetStyle;
+        // Name: fLineSeparator
+        // Type: java.lang.String
+        target.fLineSeparator = this.fLineSeparator;
     }
 }
